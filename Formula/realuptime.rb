@@ -3,27 +3,27 @@
 class Realuptime < Formula
   desc "Command-line client for the RealUptime REST API and public outage endpoint"
   homepage "https://realuptime.io/docs/cli"
-  version "0.5.1"
+  version "0.5.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/RealUptimeHQ/realuptime-cli/releases/download/cli-0.5.1/realuptime-0.5.1-darwin-arm64"
-      sha256 "4082768a2636496bb737d8a2eecee165d72ddab07cd8560b1266741c136241aa"
+      url "https://github.com/RealUptimeHQ/realuptime-cli/releases/download/cli-0.5.2/realuptime-0.5.2-darwin-arm64"
+      sha256 "14f44def3f8716a7d4647afcf4481a00e6cbb8a20ef495e34bbe1baed696d293"
     end
     on_intel do
-      url "https://github.com/RealUptimeHQ/realuptime-cli/releases/download/cli-0.5.1/realuptime-0.5.1-darwin-amd64"
-      sha256 "2c88341402ba733949a0b746ab67326973d7c10c6724eaed1d5088277bdba9fd"
+      url "https://github.com/RealUptimeHQ/realuptime-cli/releases/download/cli-0.5.2/realuptime-0.5.2-darwin-amd64"
+      sha256 "5a757c2a2f023d3afa02414e5dd96d1ebbfbe74c4089f415e100a496b830125b"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/RealUptimeHQ/realuptime-cli/releases/download/cli-0.5.1/realuptime-0.5.1-linux-arm64"
-      sha256 "c61fb6d32a32a5c5948b44034e0e13935ed56daa48de9640991abba184f0e961"
+      url "https://github.com/RealUptimeHQ/realuptime-cli/releases/download/cli-0.5.2/realuptime-0.5.2-linux-arm64"
+      sha256 "8ef8fe4a6fc6e00c533942196c8862d3abfb80a116450e365434ff063fe3fbca"
     end
     on_intel do
-      url "https://github.com/RealUptimeHQ/realuptime-cli/releases/download/cli-0.5.1/realuptime-0.5.1-linux-amd64"
-      sha256 "80ee843025851892601455672b8213c3943c008f5b34c9e17517c9da431cc492"
+      url "https://github.com/RealUptimeHQ/realuptime-cli/releases/download/cli-0.5.2/realuptime-0.5.2-linux-amd64"
+      sha256 "945b5b5784593eef9e05f377f17be55aeb27c5c76524d6248f19e105d0099bd6"
     end
   end
 
@@ -33,7 +33,7 @@ class Realuptime < Formula
   end
 
   test do
-    assert_equal "0.5.1", shell_output("#{bin}/realuptime --version").strip
+    assert_equal "0.5.2", shell_output("#{bin}/realuptime --version").strip
     assert_match "realuptime checks list", shell_output("#{bin}/realuptime help")
   end
 end
